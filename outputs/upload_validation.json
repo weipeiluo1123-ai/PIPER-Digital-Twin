@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "known": {
+    "status": "ready",
+    "entry": {
+      "id": "upload-job-1796473940448-455d8c",
+      "label": "上传 · 单右4.mp4",
+      "source": "单关节运动/单右4.mp4",
+      "video": "/datasets/piper_videos/piper_view.mp4",
+      "track": "/api/jobs/job-1796473940448-455d8c/track",
+      "width": 720,
+      "height": 736,
+      "duration": 4.733,
+      "q0": [
+        3.141592653589793,
+        1.47,
+        -1.22,
+        0.79,
+        -0.03,
+        0.04
+      ],
+      "camera": {
+        "position": [
+          0.95,
+          0.78,
+          1.15
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 36
+      }
+    }
+  },
+  "unknown": {
+    "status": "ready",
+    "expected": "ready",
+    "message": "PiPER keypoint model inference",
+    "adapter": "piper_keypoint"
+  }
+}

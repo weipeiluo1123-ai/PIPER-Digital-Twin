@@ -1,0 +1,5 @@
+# GPU training / synthetic data (install on the rented machine)
+-r requirements.txt
+pybullet>=3.2.5
+scipy>=1.10
+imageio-ffmpeg>=0.4.9

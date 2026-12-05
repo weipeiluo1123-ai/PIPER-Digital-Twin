@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>批量首帧标注 · PiPER Digital Twin</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <a class="brand" href="./index.html"><span class="brand-dot"></span> PiPER Digital Twin</a>
+    <nav>
+      <a href="./view3d.html">关节同步</a>
+      <a class="active" href="./annotate_batch.html">批量标注</a>
+      <a href="./annotate.html">单段标注</a>
+      <a href="./docs/method.md">方法说明</a>
+    </nav>
+    <span class="badge">PiPER · SEED BATCH</span>
+  </div>
+
+  <main class="annotator batch-annotator">
+    <section class="panel annotate-panel">
+      <div class="panel-head">
+        <div><span class="index">01</span><h2 id="batchTitle">载入 16 段视频</h2><small>每段首帧按顺序点 6 个关节；保存后自动下一段 · <a href="./docs/annotation-guide.md">查看指南</a></small></div>
+        <label class="file-button">选择视频（可多选）<input id="batchFiles" type="file" accept="video/*" multiple></label>
+      </div>
+      <div class="annotate-stage batch-stage">
+        <video id="batchVideo" muted playsinline preload="auto"></video>
+        <canvas id="batchCanvas"></canvas>
+        <div id="batchHint" class="placeholder">选择 `单关节运动` 文件夹里的 16 个 mp4（可一次全选）</div>
+      </div>
+      <div class="batch-nav">
+        <button id="batchPrev" class="tool-btn">上一段</button>
+        <button id="batchUndo" class="tool-btn">撤销点</button>
+        <button id="batchClear" class="tool-btn">清空点</button>
+        <button id="batchSaveNext" class="primary-btn" disabled>保存并下一段</button>
+        <button id="batchSkip" class="tool-btn">跳过</button>
+        <span id="batchProgress" class="batch-progress">0 / 0</span>
+      </div>
+    </section>
+
+    <aside class="panel annotate-side">
+      <div class="panel-head"><div><span class="index">02</span><h2>当前进度</h2><small>保存后写入本地 server</small></div></div>
+      <ol id="batchQueue" class="batch-queue"><li class="muted">尚未选择视频</li></ol>
+      <div class="annotate-note">
+        <img class="seed-reference" src="./docs/annotation_points.jpg" alt="6 点顺序参考">
+        <strong>点的顺序</strong>
+        <p>base → shoulder → elbow → wrist → tool → tip</p>
+        <ul class="seed-order">
+          <li><b>base</b>：底座转轴中心</li>
+          <li><b>shoulder</b>：大臂根部关节中心</li>
+          <li><b>elbow</b>：大臂/小臂中间关节中心</li>
+          <li><b>wrist</b>：腕部关节中心</li>
+          <li><b>tool</b>：夹爪根部/法兰中心</li>
+          <li><b>tip</b>：两指夹爪尖端中点</li>
+        </ul>
+        <p>点关节中心，不要点框的角。每段 6 个点；如果点错，用“撤销点”。</p>
+      </div>
+      <div class="annotate-actions">
+        <button id="batchSubmit" class="primary-btn" disabled>提交全部</button>
+        <button id="batchDownload" class="tool-btn" disabled>下载 JSON</button>
+      </div>
+      <pre id="batchStatus" class="seed-preview">未开始</pre>
+    </aside>
+  </main>
+  <script src="./js/annotate_batch.js"></script>
+</body>
+</html>

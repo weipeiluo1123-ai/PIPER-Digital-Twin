@@ -1,0 +1,39 @@
+{
+  "robot_label": "AgileX PiPER",
+  "view": "rear2",
+  "joint_names": [
+    "base",
+    "shoulder",
+    "elbow",
+    "wrist",
+    "tool",
+    "tip"
+  ],
+  "points_px": [
+    [
+      375.3,
+      1013.7
+    ],
+    [
+      375.3,
+      875.7
+    ],
+    [
+      273.0,
+      932.0
+    ],
+    [
+      335.7,
+      688.0
+    ],
+    [
+      361.0,
+      594.0
+    ],
+    [
+      361.0,
+      594.0
+    ]
+  ],
+  "note": "batch annotation from annotate_batch.html"
+}

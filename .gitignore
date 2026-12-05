@@ -1,0 +1,19 @@
+# runtime
+uploads/
+jobs/
+runs/
+outputs/*.png
+outputs/*.jpg
+*.pyc
+__pycache__/
+
+# credentials / local
+.env
+.env.*
+*.pem
+*.key
+*.p12
+.DS_Store
+
+# optional large checkpoints
+# models/piper_keypoint/*.pt

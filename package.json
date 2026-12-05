@@ -1,0 +1,14 @@
+{
+  "name": "piper-digital-twin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Video + joint boxes + official PiPER URDF visual proxy twin",
+  "scripts": {
+    "start": "node server.js",
+    "validate": "python3 tools/validate_project.py",
+    "test:upload": "python3 tools/test_upload_api.py"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

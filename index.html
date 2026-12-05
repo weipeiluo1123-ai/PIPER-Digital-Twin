@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <title>PiPER Digital Twin</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="landing">
+  <header class="hero">
+    <div class="hero-kicker">ROBOT ANGLE TWIN / PiPER</div>
+    <h1>把视频里的关节运动<br><em>同步到 PiPER 三维模型</em></h1>
+    <p>参考 camera3Dlive 的时间轴、目标框和兜底思路：视频、关节框、关节曲线和官方 PiPER URDF 模型共用一条时间轴。</p>
+    <div class="hero-actions">
+      <a class="primary" href="./view3d.html">打开关节同步 Demo</a>
+      <a class="secondary" href="./annotate_batch.html">批量标注 16 段</a>
+      <a class="secondary" href="./annotate.html">新增视频输入</a>
+      <a class="secondary" href="./docs/method.md">阅读方法说明</a>
+    </div>
+  </header>
+  <section class="cards">
+    <article><span>01</span><h2>关节框</h2><p>用 KLT 跟踪 6 个关节/连杆点，框随时间轴移动；离线轨迹兜底，避免检测抖动。</p></article>
+    <article><span>02</span><h2>PiPER 模型</h2><p>松灵官方 URDF + DAE 网格，按关节轴和限位驱动，不是通用骨架。</p></article>
+    <article><span>03</span><h2>时间同步</h2><p>单一视频主时钟；播放、暂停、拖动、倍速同时作用于框、曲线和三维模型。</p></article>
+  </section>
+  <footer class="landing-footer">视觉代理 Demo · 不是编码器级测量 · 详细限制见 docs/method.md</footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+# Runtime inference (local, CPU; no GPU required)
+ultralytics==8.3.0
+opencv-python-headless>=4.8,<5
+numpy>=1.23

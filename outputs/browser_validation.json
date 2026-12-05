@@ -1,0 +1,138 @@
+{
+  "ok": true,
+  "url": "http://127.0.0.1:8766/view3d.html",
+  "checks": [
+    {
+      "name": "model loaded",
+      "pass": true
+    },
+    {
+      "name": "video ready",
+      "pass": true
+    },
+    {
+      "name": "video not paused (muted autoplay)",
+      "pass": true
+    },
+    {
+      "name": "video advances or loops",
+      "pass": true
+    },
+    {
+      "name": "boxes canvas sized",
+      "pass": true
+    },
+    {
+      "name": "view sync default on",
+      "pass": true
+    },
+    {
+      "name": "status moved to corner",
+      "pass": true
+    },
+    {
+      "name": "q has six labels",
+      "pass": true
+    },
+    {
+      "name": "q changes over time",
+      "pass": true
+    },
+    {
+      "name": "no runtime exceptions",
+      "pass": true
+    },
+    {
+      "name": "preset left3 bound",
+      "pass": true
+    },
+    {
+      "name": "preset left3 dimensions",
+      "pass": true
+    },
+    {
+      "name": "preset left3 q",
+      "pass": true
+    },
+    {
+      "name": "preset left3 autoplay",
+      "pass": true
+    },
+    {
+      "name": "no runtime exceptions after switch",
+      "pass": true
+    },
+    {
+      "name": "upload analysis completed",
+      "pass": true
+    },
+    {
+      "name": "upload auto-loaded video",
+      "pass": true
+    },
+    {
+      "name": "upload not added to default list",
+      "pass": true
+    },
+    {
+      "name": "all 16 library entries load",
+      "pass": true
+    }
+  ],
+  "first": {
+    "status": "官方 PiPER URDF · 6 转动关节 + AGX 夹爪",
+    "q": "J1=3.14  J2=1.49  J3=-1.24  J4=0.81  J5=-0.04  J6=0.16",
+    "t": 4.2913,
+    "paused": false,
+    "ready": 4,
+    "overlay": [
+      1273,
+      1301
+    ],
+    "syncView": true,
+    "statusClass": "scene-status"
+  },
+  "second": {
+    "q": "J1=3.14  J2=1.46  J3=-1.25  J4=0.82  J5=-0.03  J6=-0.02",
+    "t": 0.9508,
+    "paused": false
+  },
+  "third": {
+    "src": "piper_left3.mp4",
+    "w": 720,
+    "h": 672,
+    "q": "J1=3.14  J2=0.98  J3=-1.34  J4=0.27  J5=0.14  J6=1.22",
+    "paused": false
+  },
+  "exceptions": [],
+  "screenshot": "docs/browser_smoke.png",
+  "preset_screenshot": "docs/preset_left3.png",
+  "upload": {
+    "job": "解析完成 · 已加载",
+    "src": "piper_view.mp4",
+    "options": [
+      "单右4 · 侧视",
+      "单左3 · 左侧",
+      "单后1",
+      "单后2",
+      "单前1",
+      "单前2",
+      "单右1",
+      "单右2",
+      "单右3",
+      "单右5",
+      "单右6",
+      "单左1",
+      "单左2",
+      "单左4",
+      "单左5",
+      "单左6"
+    ],
+    "selected": ""
+  },
+  "upload_screenshot": "docs/upload_smoke.png",
+  "library": {
+    "count": 16,
+    "bad": []
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "video_seconds": 4.6,
+  "source_fps": 30.0,
+  "processed_samples": 35,
+  "output_fps": 7.5,
+  "sample_every_n_frames": 4,
+  "joint_tracking": {
+    "base": {
+      "valid_samples": 35,
+      "total_samples": 35,
+      "stabilized_range_px": [
+        14.103271484375,
+        33.911865234375
+      ]
+    },
+    "shoulder": {
+      "valid_samples": 35,
+      "total_samples": 35,
+      "stabilized_range_px": [
+        4.696075439453125,
+        3.171875
+      ]
+    },
+    "elbow": {
+      "valid_samples": 35,
+      "total_samples": 35,
+      "stabilized_range_px": [
+        14.594001770019531,
+        37.0513916015625
+      ]
+    },
+    "wrist": {
+      "valid_samples": 35,
+      "total_samples": 35,
+      "stabilized_range_px": [
+        21.773895263671875,
+        56.99176025390625
+      ]
+    },
+    "tool": {
+      "valid_samples": 35,
+      "total_samples": 35,
+      "stabilized_range_px": [
+        20.1263427734375,
+        70.27593994140625
+      ]
+    },
+    "tip": {
+      "valid_samples": 35,
+      "total_samples": 35,
+      "stabilized_range_px": [
+        18.8458251953125,
+        67.438720703125
+      ]
+    }
+  }
+}

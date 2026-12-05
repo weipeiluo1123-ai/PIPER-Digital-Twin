@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-04",
+  "goal": "Find a drop-in pretrained model for AgileX PiPER 6-joint RGB video",
+  "conclusion": "No PiPER-specific public checkpoint found; closest robot-pose models require PiPER re-training/fine-tuning; human pose model is semantically incompatible.",
+  "local_tests": {
+    "yolo11n_pose": {
+      "input": "单右4.mp4 first frame, 4K",
+      "boxes": 0,
+      "keypoints": 0,
+      "note": "COCO human pose model; PiPER is not a person. Negative test, not a tunable issue."
+    },
+    "hough_circles": {
+      "input": "单右4.mp4 first frame, 720x733 crop",
+      "candidates": 44,
+      "seed_points_with_candidate_within_37px": 5,
+      "seed_points_total": 6,
+      "note": "Many false candidates from plates/background/robot car; requires ROI and chain filtering, not a pretrained model."
+    },
+    "robopose": {
+      "pretrained_robots": ["Panda", "Kuka", "Baxter", "OWI"],
+      "piper_checkpoint": false,
+      "note": "Paper training used 44 GPUs; code requires PyTorch3D/CUDA; not a drop-in demo."
+    },
+    "horopose": {
+      "pretrained_robots": ["Panda", "Kuka", "Baxter"],
+      "piper_checkpoint": false,
+      "note": "ECCV 2024; single V100 training possible; needs PiPER URDF/data."
+    },
+    "pk_roked": {
+      "pretrained_robots": ["Panda-Orb"],
+      "piper_checkpoint": false,
+      "note": "IEEE T-RO 2025; 2D keypoints + 2D-6D fusion; needs PiPER synthetic/real data."
+    }
+  },
+  "recommendation": [
+    "Use PiPER encoder/SDK if available; it gives true q and does not need a vision model.",
+    "Otherwise fine-tune a small YOLO11-Pose/heatmap keypoint model with PiPER synthetic + real data.",
+    "Do not use human pose models; do not zero-shot RoboPose/HoRoPose on PiPER for a demo.",
+    "For a temporary no-training fallback, Hough/red-ring auto-seed is possible but needs engineering and will be unreliable."
+  ]
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>新增输入 · 首帧关节标注 | PiPER Digital Twin</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <a class="brand" href="./index.html"><span class="brand-dot"></span> PiPER Digital Twin</a>
+    <nav>
+      <a href="./view3d.html">关节同步</a>
+      <a href="./annotate_batch.html">批量标注</a>
+      <a class="active" href="./annotate.html">新增输入</a>
+      <a href="./docs/method.md">方法说明</a>
+    </nav>
+    <span class="badge">PiPER · INPUT ADAPTER</span>
+  </div>
+
+  <main class="annotator">
+    <section class="panel annotate-panel">
+      <div class="panel-head">
+        <div><span class="index">01</span><h2>载入新视频并点 6 个关节</h2><small>同一 PiPER 型号；顺序：base → shoulder → elbow → wrist → tool → tip</small></div>
+        <label class="file-button">选择视频<input id="videoFile" type="file" accept="video/*"></label>
+      </div>
+      <div class="annotate-stage">
+        <video id="srcVideo" muted playsinline preload="auto"></video>
+        <canvas id="annotateCanvas"></canvas>
+        <div id="annotateHint" class="placeholder">请选择一个 PiPER 视频，然后在首帧依次点击 6 个关节/连杆点</div>
+      </div>
+    </section>
+
+    <aside class="panel annotate-side">
+      <div class="panel-head"><div><span class="index">02</span><h2>种子点</h2><small>导出后交给 track_joints.py</small></div></div>
+      <ol id="pointList" class="point-list">
+        <li>base</li><li>shoulder</li><li>elbow</li><li>wrist</li><li>tool</li><li>tip</li>
+      </ol>
+      <div class="annotate-actions">
+        <button id="undoPoint" class="tool-btn">撤销上一个</button>
+        <button id="clearPoints" class="tool-btn">清空</button>
+        <button id="exportSeed" class="primary-btn">导出 seed JSON</button>
+      </div>
+      <pre id="seedPreview" class="seed-preview">尚未标注</pre>
+      <div class="annotate-note">
+        <strong>下一步</strong>
+        <p>导出 seed 后运行：</p>
+        <code>tools/track_joints.py --video ... --seeds seed.json --output ...</code>
+        <code>tools/build_web_data.py --track ... --id ... --width ... --height ...</code>
+        <p>脚本会把新条目注册到 <code>data/library.json</code>，刷新页面即可在下拉框看到。</p>
+      </div>
+    </aside>
+  </main>
+  <script src="./js/annotate.js"></script>
+</body>
+</html>

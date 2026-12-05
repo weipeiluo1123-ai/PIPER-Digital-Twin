@@ -1,0 +1,505 @@
+{
+  "schema": "piper-digital-twin/library/v1",
+  "robot": "agx_piper",
+  "description": "PiPER video inputs. Add a new entry + track JSON to register another video; the frontend has no hardcoded video list.",
+  "entries": [
+    {
+      "id": "side4",
+      "label": "单右4 · 侧视",
+      "source": "单关节运动/单右4.mp4",
+      "video": "datasets/piper_videos/piper_view.mp4",
+      "track": "data/track_side4.json",
+      "seed": "configs/piper_sideview_6.json",
+      "width": 720,
+      "height": 736,
+      "duration": 4.733,
+      "q0": [
+        3.141592653589793,
+        1.47,
+        -1.22,
+        0.79,
+        -0.03,
+        0.04
+      ],
+      "camera": {
+        "position": [
+          0.95,
+          0.78,
+          1.15
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 36
+      }
+    },
+    {
+      "id": "left3",
+      "label": "单左3 · 左侧",
+      "source": "单关节运动/单左3.mp4",
+      "video": "datasets/piper_videos/piper_left3.mp4",
+      "track": "data/track_left3.json",
+      "seed": "configs/piper_left3_6.json",
+      "width": 720,
+      "height": 672,
+      "duration": 4.567,
+      "q0": [
+        3.141592653589793,
+        0.92,
+        -1.35,
+        0.55,
+        0.1,
+        0.0
+      ],
+      "camera": {
+        "position": [
+          -0.95,
+          0.72,
+          1.1
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 36
+      }
+    },
+    {
+      "id": "rear1",
+      "label": "单后1",
+      "source": "单关节运动/单后1.mp4",
+      "video": "datasets/piper_videos/piper_rear1.mp4",
+      "track": "data/track_rear1.json",
+      "width": 720,
+      "height": 1280,
+      "duration": 5.6,
+      "q0": [
+        3.141592653589793,
+        1.0,
+        -1.3,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "camera": {
+        "position": [
+          0.15,
+          0.8,
+          -1.2
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 36
+      }
+    },
+    {
+      "id": "rear2",
+      "label": "单后2",
+      "source": "单关节运动/单后2.mp4",
+      "video": "datasets/piper_videos/piper_rear2.mp4",
+      "track": "data/track_rear2.json",
+      "width": 720,
+      "height": 1280,
+      "duration": 7.4,
+      "q0": [
+        3.141592653589793,
+        1.0,
+        -1.3,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "camera": {
+        "position": [
+          0.15,
+          0.8,
+          -1.2
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 36
+      }
+    },
+    {
+      "id": "front1",
+      "label": "单前1",
+      "source": "单关节运动/单前1.mp4",
+      "video": "datasets/piper_videos/piper_front1.mp4",
+      "track": "data/track_front1.json",
+      "width": 720,
+      "height": 1280,
+      "duration": 5.333,
+      "q0": [
+        3.141592653589793,
+        1.0,
+        -1.3,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "camera": {
+        "position": [
+          0.15,
+          0.8,
+          1.2
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 36
+      }
+    },
+    {
+      "id": "front2",
+      "label": "单前2",
+      "source": "单关节运动/单前2.mp4",
+      "video": "datasets/piper_videos/piper_front2.mp4",
+      "track": "data/track_front2.json",
+      "width": 720,
+      "height": 1280,
+      "duration": 7.233,
+      "q0": [
+        3.141592653589793,
+        1.0,
+        -1.3,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "camera": {
+        "position": [
+          0.15,
+          0.8,
+          1.2
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 36
+      }
+    },
+    {
+      "id": "right1",
+      "label": "单右1",
+      "source": "单关节运动/单右1.mp4",
+      "video": "datasets/piper_videos/piper_right1.mp4",
+      "track": "data/track_right1.json",
+      "width": 720,
+      "height": 1280,
+      "duration": 4.833,
+      "q0": [
+        3.141592653589793,
+        1.47,
+        -1.22,
+        0.79,
+        -0.03,
+        0.04
+      ],
+      "camera": {
+        "position": [
+          0.95,
+          0.78,
+          1.15
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 36
+      }
+    },
+    {
+      "id": "right2",
+      "label": "单右2",
+      "source": "单关节运动/单右2.mp4",
+      "video": "datasets/piper_videos/piper_right2.mp4",
+      "track": "data/track_right2.json",
+      "width": 720,
+      "height": 1280,
+      "duration": 6.267,
+      "q0": [
+        3.141592653589793,
+        1.47,
+        -1.22,
+        0.79,
+        -0.03,
+        0.04
+      ],
+      "camera": {
+        "position": [
+          0.95,
+          0.78,
+          1.15
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 36
+      }
+    },
+    {
+      "id": "right3",
+      "label": "单右3",
+      "source": "单关节运动/单右3.mp4",
+      "video": "datasets/piper_videos/piper_right3.mp4",
+      "track": "data/track_right3.json",
+      "width": 720,
+      "height": 1280,
+      "duration": 4.9,
+      "q0": [
+        3.141592653589793,
+        1.47,
+        -1.22,
+        0.79,
+        -0.03,
+        0.04
+      ],
+      "camera": {
+        "position": [
+          0.95,
+          0.78,
+          1.15
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 36
+      }
+    },
+    {
+      "id": "right5",
+      "label": "单右5",
+      "source": "单关节运动/单右5.mp4",
+      "video": "datasets/piper_videos/piper_right5.mp4",
+      "track": "data/track_right5.json",
+      "width": 720,
+      "height": 1280,
+      "duration": 4.533,
+      "q0": [
+        3.141592653589793,
+        1.47,
+        -1.22,
+        0.79,
+        -0.03,
+        0.04
+      ],
+      "camera": {
+        "position": [
+          0.95,
+          0.78,
+          1.15
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 36
+      }
+    },
+    {
+      "id": "right6",
+      "label": "单右6",
+      "source": "单关节运动/单右6.mp4",
+      "video": "datasets/piper_videos/piper_right6.mp4",
+      "track": "data/track_right6.json",
+      "width": 720,
+      "height": 1280,
+      "duration": 6.3,
+      "q0": [
+        3.141592653589793,
+        1.47,
+        -1.22,
+        0.79,
+        -0.03,
+        0.04
+      ],
+      "camera": {
+        "position": [
+          0.95,
+          0.78,
+          1.15
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 36
+      }
+    },
+    {
+      "id": "left1",
+      "label": "单左1",
+      "source": "单关节运动/单左1.mp4",
+      "video": "datasets/piper_videos/piper_left1.mp4",
+      "track": "data/track_left1.json",
+      "width": 720,
+      "height": 1280,
+      "duration": 7.067,
+      "q0": [
+        3.141592653589793,
+        0.92,
+        -1.35,
+        0.55,
+        0.1,
+        0.0
+      ],
+      "camera": {
+        "position": [
+          -0.95,
+          0.72,
+          1.1
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 36
+      }
+    },
+    {
+      "id": "left2",
+      "label": "单左2",
+      "source": "单关节运动/单左2.mp4",
+      "video": "datasets/piper_videos/piper_left2.mp4",
+      "track": "data/track_left2.json",
+      "width": 720,
+      "height": 1280,
+      "duration": 4.833,
+      "q0": [
+        3.141592653589793,
+        0.92,
+        -1.35,
+        0.55,
+        0.1,
+        0.0
+      ],
+      "camera": {
+        "position": [
+          -0.95,
+          0.72,
+          1.1
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 36
+      }
+    },
+    {
+      "id": "left4",
+      "label": "单左4",
+      "source": "单关节运动/单左4.mp4",
+      "video": "datasets/piper_videos/piper_left4.mp4",
+      "track": "data/track_left4.json",
+      "width": 720,
+      "height": 1280,
+      "duration": 4.767,
+      "q0": [
+        3.141592653589793,
+        0.92,
+        -1.35,
+        0.55,
+        0.1,
+        0.0
+      ],
+      "camera": {
+        "position": [
+          -0.95,
+          0.72,
+          1.1
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 36
+      }
+    },
+    {
+      "id": "left5",
+      "label": "单左5",
+      "source": "单关节运动/单左5.mp4",
+      "video": "datasets/piper_videos/piper_left5.mp4",
+      "track": "data/track_left5.json",
+      "width": 720,
+      "height": 1280,
+      "duration": 4.6,
+      "q0": [
+        3.141592653589793,
+        0.92,
+        -1.35,
+        0.55,
+        0.1,
+        0.0
+      ],
+      "camera": {
+        "position": [
+          -0.95,
+          0.72,
+          1.1
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 36
+      }
+    },
+    {
+      "id": "left6",
+      "label": "单左6",
+      "source": "单关节运动/单左6.mp4",
+      "video": "datasets/piper_videos/piper_left6.mp4",
+      "track": "data/track_left6.json",
+      "width": 720,
+      "height": 1280,
+      "duration": 4.7,
+      "q0": [
+        3.141592653589793,
+        0.92,
+        -1.35,
+        0.55,
+        0.1,
+        0.0
+      ],
+      "camera": {
+        "position": [
+          -0.95,
+          0.72,
+          1.1
+        ],
+        "target": [
+          0,
+          0.3,
+          0
+        ],
+        "fov": 36
+      }
+    }
+  ]
+}

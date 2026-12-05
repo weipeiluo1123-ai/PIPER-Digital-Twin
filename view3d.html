@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <title>PiPER 关节运动同步 | PiPER Digital Twin</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <script type="importmap">
+    {"imports":{"three":"./vendor/three.module.js","three/addons/controls/OrbitControls.js":"./vendor/OrbitControls.js","three/addons/loaders/ColladaLoader.js":"./vendor/ColladaLoader.js"}}
+  </script>
+</head>
+<body>
+  <div class="topbar">
+    <a class="brand" href="./index.html"><span class="brand-dot"></span> PiPER Digital Twin</a>
+    <nav>
+      <a class="active" href="./view3d.html">关节同步</a>
+      <a href="./annotate_batch.html">批量标注</a>
+      <a href="./annotate.html">新增输入</a>
+      <a href="./docs/method.md">方法说明</a>
+      <a href="./index.html">项目首页</a>
+    </nav>
+    <label class="preset">视频
+      <select id="presetSelect">
+        <option value="" hidden>上传结果</option>
+        <option value="">载入中…</option>
+      </select>
+    </label>
+    <label class="upload-btn">上传分析<input id="uploadVideo" type="file" accept="video/*"></label>
+    <span id="jobStatus" class="job-status"></span>
+    <span class="badge">PiPER · VISUAL PROXY</span>
+  </div>
+
+  <main class="workspace">
+    <section class="panel video-panel">
+      <div class="panel-head">
+        <div><span class="index">01</span><h2>机械臂视频 + 关节框</h2><small id="videoInfo">单右4 · 720×736 · 30 fps</small> <span id="sourceLabel" class="source-label">默认输入</span></div>
+        <span class="pill">VIDEO</span>
+      </div>
+      <div class="video-stage">
+        <video id="video" muted playsinline autoplay loop preload="auto"></video>
+        <canvas id="trackOverlay"></canvas>
+        <div id="videoPlaceholder" class="placeholder">正在载入视频…</div>
+      </div>
+      <div class="caption"><span>检测框</span><strong>J1–J6 由 KLT 跟踪的 2D 关节/连杆点</strong></div>
+    </section>
+
+    <section class="panel model-panel">
+      <div class="panel-head">
+        <div><span class="index">02</span><h2>PiPER 三维模型</h2><small>官方 URDF + DAE 网格</small></div>
+        <span class="pill model">URDF MODEL</span>
+      </div>
+      <div id="scene" class="scene">
+        <div id="modelStatus" class="scene-status">正在载入 PiPER URDF…</div>
+        <div class="scene-tools">
+          <button id="resetView">重置视角</button>
+          <label class="view-sync" title="按视频预设对齐 3D 相机；不是逐帧相机位姿跟踪"><input id="syncView" type="checkbox" checked>同步视角</label>
+          <span>取消勾选后可拖动旋转</span>
+        </div>
+      </div>
+      <div class="caption"><span>状态</span><strong id="qReadout">J1–J6 等待视频…</strong></div>
+    </section>
+  </main>
+
+  <section class="panel chart-panel">
+    <div class="panel-head">
+      <div><span class="index">03</span><h2>关节运动曲线</h2><small>2D 关节框 → 投影角 → PiPER 关节</small></div>
+      <span class="pill estimate">VISUAL ESTIMATE</span>
+    </div>
+    <canvas id="jointChart" width="1200" height="210"></canvas>
+  </section>
+
+  <footer class="transport">
+    <button id="playBtn" class="play">▶</button>
+    <button id="restartBtn" class="icon" title="从头播放">↺</button>
+    <div class="timeline">
+      <span id="currentTime">00:00.0</span>
+      <input id="seek" type="range" min="0" max="1000" value="0">
+      <span id="duration">00:00.0</span>
+    </div>
+    <label class="speed">速度
+      <select id="speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+    </label>
+    <label class="gain">同步增强
+      <input id="syncGain" type="range" min="0.5" max="2.5" step="0.05" value="1.35">
+      <b id="gainValue">1.35×</b>
+    </label>
+    <span id="autoplayHint" class="hint"></span><span class="sync"><i></i>视频 / 模型 / 框 同时间轴</span>
+  </footer>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

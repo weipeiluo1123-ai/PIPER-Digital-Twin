@@ -1,0 +1,14 @@
+{
+  "robot_label": "AgileX PiPER side view",
+  "view": "single_right_side",
+  "joint_names": ["base", "shoulder", "elbow", "wrist", "tool", "tip"],
+  "points_px": [
+    [1060, 2820],
+    [1035, 2570],
+    [1730, 2240],
+    [1030, 2070],
+    [500, 1960],
+    [372, 1928]
+  ],
+  "note": "Approximate first-frame landmarks for 单右4.mp4; manually seeded, tracked by KLT."
+}
