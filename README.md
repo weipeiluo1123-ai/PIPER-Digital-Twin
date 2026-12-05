@@ -1,7 +1,6 @@
 # PiPER-Digital-Twin
 
-**仓库**：[github.com/weipeiluo1123-ai/PIPER-Digital-Twin](https://github.com/weipeiluo1123-ai/PIPER-Digital-Twin)  
-![validate](https://github.com/weipeiluo1123-ai/PIPER-Digital-Twin/actions/workflows/validate.yml/badge.svg)
+**仓库**：[github.com/weipeiluo1123-ai/PIPER-Digital-Twin](https://github.com/weipeiluo1123-ai/PIPER-Digital-Twin)
 
 > 单目 RGB 视频驱动的 **AgileX PiPER 6-DOF** 机械臂视觉数字孪生 Demo。  
 > 视频、关节框、关节曲线和官方 URDF 3D 模型共用一条时间轴。
