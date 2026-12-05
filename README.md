@@ -11,7 +11,7 @@
 
 [![左真实视频 / 右 3D](docs/side_by_side.jpg)](docs/side_by_side.mp4)
 
-> 点击缩略图打开 `docs/side_by_side.mp4`（约 4.7 秒，10 fps，屏幕同步录制）。
+> 点击缩略图打开 `docs/side_by_side.mp4`（约 4.5 秒，10 fps，屏幕同步录制）。
 
 ## 这是什么
 

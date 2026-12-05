@@ -75,7 +75,7 @@ node tools/smoke_browser.mjs
 - `docs/library_16.png`：16 段全部注册后的页面；
 - `docs/all16_right5.png`、`docs/all16_front1.png`：新增单右5 / 单前1 的联合调试截图；
 - `docs/preview_full.png`：完整页面；
-- `docs/side_by_side.mp4`：左真实视频 / 右 3D 同步对比（约 4.7s）；
+- `docs/side_by_side.mp4`：左真实视频 / 右 3D 同步对比（约 4.5s）；
 - `docs/motion_compare.png`：0.5 s / 2.6 s 两个时刻对比。
 
 ## 3. 上传 API 验证
