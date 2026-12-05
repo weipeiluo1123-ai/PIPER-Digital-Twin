@@ -39,6 +39,8 @@
 
 ## 训练
 
+- [本地模型训练说明](model-training.md) — 合成/真实数据、标签、网络、两轮训练、复现命令
+
 - [现成模型调研](pretrained-survey.md) — RoboPose/HoRoPose/人体姿态评测
 - [模型微调记录](training-rounds.md) — Round 1/2、数据、误差
 - [云端训练脚本](local-cloud.md#5-推荐模式需要时租训练完释放) — `tools/cloud/`

@@ -231,6 +231,7 @@ PiPER-Digital-Twin/
 | [docs/windows.md](docs/windows.md) | Windows 安装与路径 |
 | [docs/git-setup.md](docs/git-setup.md) | 建仓库、Git LFS、发布 |
 | [docs/validation.md](docs/validation.md) | 验证报告 |
+| [docs/model-training.md](docs/model-training.md) | 本地推理模型如何训练、数据和标签 |
 | [docs/training-rounds.md](docs/training-rounds.md) | 两轮微调记录 |
 | [docs/pretrained-survey.md](docs/pretrained-survey.md) | 现成 PiPER 模型调研 |
 | [docs/audit.md](docs/audit.md) | 本次项目梳理记录 |

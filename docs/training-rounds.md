@@ -1,5 +1,7 @@
 # PiPER 关键点模型微调记录
 
+> 完整数据/标签/网络/复现说明见 [model-training.md](model-training.md)。
+
 ## 1. 数据
 
 ### 合成数据
