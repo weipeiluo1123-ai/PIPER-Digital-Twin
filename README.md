@@ -1,6 +1,7 @@
 # PiPER-Digital-Twin
 
-**仓库**：[github.com/weipeiluo1123-ai/PIPER-Digital-Twin](https://github.com/weipeiluo1123-ai/PIPER-Digital-Twin)
+**仓库**：[github.com/weipeiluo1123-ai/PIPER-Digital-Twin](https://github.com/weipeiluo1123-ai/PIPER-Digital-Twin)  
+![validate](https://github.com/weipeiluo1123-ai/PIPER-Digital-Twin/actions/workflows/validate.yml/badge.svg)
 
 > 单目 RGB 视频驱动的 **AgileX PiPER 6-DOF** 机械臂视觉数字孪生 Demo。  
 > 视频、关节框、关节曲线和官方 URDF 3D 模型共用一条时间轴。
@@ -277,6 +278,17 @@ PiPER-Digital-Twin/
 | Windows 训练脚本跑不了 | `tools/cloud/*.sh` 是 Linux 脚本；用 WSL/Git Bash 或 AutoDL |
 
 ---
+
+## 引用
+
+如果这个项目对你的工作有帮助，请引用：
+
+```text
+PiPER-Digital-Twin contributors. PiPER-Digital-Twin: video-driven digital twin demo.
+https://github.com/weipeiluo1123-ai/PIPER-Digital-Twin
+```
+
+机器可读引用信息见 [CITATION.cff](CITATION.cff)。
 
 ## 第三方与许可
 

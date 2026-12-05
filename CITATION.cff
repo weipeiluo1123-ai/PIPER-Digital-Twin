@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the repository and the AgileX PiPER URDF."
+title: "PiPER-Digital-Twin"
+abstract: "A browser-based visual digital twin demo for the AgileX PiPER 6-DOF arm, driven by monocular RGB video."
+authors:
+  - family-names: "PiPER-Digital-Twin"
+    given-names: "contributors"
+repository-code: "https://github.com/weipeiluo1123-ai/PIPER-Digital-Twin"
+license: MIT
+keywords:
+  - robotics
+  - digital twin
+  - PiPER
+  - pose estimation
+  - Three.js

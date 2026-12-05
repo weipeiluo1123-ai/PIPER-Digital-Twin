@@ -47,6 +47,9 @@
 
 ## 验证
 
+- [CITATION.cff](../CITATION.cff) — 引用信息
+- [.github/workflows/validate.yml](../.github/workflows/validate.yml) — 静态 CI
+
 - [验证报告](validation.md) — 静态 5383 项、浏览器 19/19、上传 API
 - [测试脚本](../tools/) — `validate_project.py`、`smoke_browser.mjs`、`test_upload_api.py`
 
